@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oficial</title>
+</head>
+<style>
+    body{
+        background-color:rgb(37, 37, 37);
+        font-family:arial;
+        margin:0;
+    }
+
+    @media(max-width:600px){
+        body{background-color:rgb(36, 36, 36);
+        }
+    }
+
+    .card1 h1{
+        color:white;
+        font-size:clamp(20px, 3vw 64px);
+        margin:-5px auto 15px;
+    }
+
+    .card1 p{
+        color:white;
+        font-size:clamp(16px, 3vw, 19px);
+        margin:-10px auto 20px;
+    }
+
+    .hero{
+        display:flex;
+        margin:20px auto 5px;
+        width:80%;
+        min-width:200px;
+        max-width:1000px;
+        background-color:rgb(59, 59, 59);
+        padding:18px 10px 0px 7px; 
+        gap:15px;
+        border-radius:10px;
+    }
+
+    @media(max-width:600px){
+        .hero{
+            box-sizing:border-box;
+            width:100%;
+            background-color:rgba(128, 128, 128, 0);
+        }
+    }
+
+    .hero img{
+        width:clamp(60px, 12vw, 100px);
+        height:clamp(60px, 20vw, 90px);
+        border-radius:20px;
+    }
+
+    .card4{
+        background-color:rgb(34, 34, 34);
+        width:100%;
+        margin:-20px auto 10px;
+        padding:5px 20px;
+        box-sizing:border-box;
+    }
+
+    .card4 h1{
+        color:white;
+        font-family:Georgia;
+    }
+
+    .card2{
+        min-width:200px;
+        max-width:1000px;
+        display:flex;
+        justify-content:center;
+        margin:auto;
+    }
+
+    .card2 button{
+        width:60%;
+        padding:8px;
+        border-radius:10px;
+        border:none;
+        cursor:pointer;
+        margin:auto;
+        display:block;
+        max-width:400px;
+        min-width:140px;
+        font-size: clamp(0.875rem, 2vw, 1.25rem); 
+        background-color:yellow;
+    }
+</style>
+<body>
+    <div class="card4">
+        <h1>Barber</h1>
+    </div>
+   <div class="hero">
+       <img src="foto10.jpg">
+       <div class="card1">
+    <h1>Sua barbearia</h1>
+    <p>Avenida Noe Mendes - Teresina, Piaui</p>
+    <p>⭐ 5.0</p> 
+    <p>🏪 Aberto agora </p>
+    </div>
+   </div>
+   <div class="card2">
+    <button>WhatsApp</button>
+   </div>
+</body>
+</html>
